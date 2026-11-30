@@ -37,6 +37,15 @@ Výsledky matematických úloh počítá program a kontroluje je nezávislý dru
 Každá česká úloha má zdroje (zejména ÚJČ AV ČR) a je ručně schválena člověkem.
 
 Obsah k vyjmenovaným slovům používá jen slova ze školního seznamu a slova k nim příbuzná, nic z rozšířených seznamů.
+## Systémové požadavky
+Prohlížeč z posledních let: Chrome nebo Edge 111 a novější, Firefox 114 a novější, Safari 16.4 a novější (také na iPhonu a iPadu).
+
+Obrazovku širokou aspoň 360 pixelů(Výšku ve stovkách také), tedy běžný telefon to splňuje velice. Funguje i tablet a počítač.
+
+Internet jen při prvním otevření. Potom Archík funguje i bez připojení.
+
+Prohlížeč, který si smí ukládat data. V anonymním okně se postup po zavření ztratí.
+
 ## Soukromí
 Nikam se nic neodesílá, jediné co používáme je ukládání pokroku v prohlížeči.
 
@@ -60,6 +69,11 @@ v0.1.1 30.10.2026-21.11.2026
 
 v0.2 21.11.2026-22.11.2026 (lol)
 
-v0.2.1 22.11.2026-teď
+v0.2.1 22.11.2026-30.11.2026
+
+v0.2.2 30.11.2026-teď
 
 Projekt vznikl 2. 10. 2026.
+
+## QR kód na konec pro sdílení
+<img width="820" height="820" alt="archik-qr" src="https://github.com/user-attachments/assets/12770d3e-a2f1-46ca-830d-44d8db1b3ba4" />
