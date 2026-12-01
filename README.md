@@ -27,6 +27,10 @@ Slouží k testování a jako ukázka.
    - Přehled pokroku a kalendář s termíny zkoušek;
    - Tisk pro učitele (list A4 bez klíče, znovu vytisknutelný podle kódu);
    - Tiché zvuky, lehký režim a záloha pokroku do souboru;
+   - Po dokončení sady se ukáže seznam úloh, ve kterých byla chyba. U úloh z češtiny je odkaz na pravidlo. Tlačítko „Zopakovat chyby“ je dá znovu;
+   - Možnost přidat na plochu;
+   - Licence je vždy dole s odkazem na stránku pro více informací;
+   - Kompatibilita se čtečkou obrazovky;
    - Další oblasti přijdou.
 ## Jak hlídáme správnost?
 **Upřímná poznámka: vzniká s pomocí AI, ale nic se k žákům nedostane bez lidské kontroly.**
@@ -71,7 +75,9 @@ v0.2 21.11.2026-22.11.2026 (lol)
 
 v0.2.1 22.11.2026-30.11.2026
 
-v0.2.2 30.11.2026-teď
+v0.2.2 30.11.2026-1.12.2026 (Jeden den znovu)
+
+v0.2.3 1.12.2026-teď
 
 Projekt vznikl 2. 10. 2026.
 
