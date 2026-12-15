@@ -31,6 +31,7 @@ Slouží k testování a jako ukázka.
    - Možnost přidat na plochu;
    - Licence je vždy dole s odkazem na stránku pro více informací;
    - Kompatibilita se čtečkou obrazovky;
+   - Vánoční mód kolem období svátků🎄;
    - Další oblasti přijdou.
 ## Jak hlídáme správnost?
 **Upřímná poznámka: vzniká s pomocí AI, ale nic se k žákům nedostane bez lidské kontroly.**
