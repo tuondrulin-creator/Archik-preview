@@ -33,16 +33,18 @@ Slouží k testování a jako ukázka.
    - Kompatibilita se čtečkou obrazovky;
    - Vánoční mód kolem období svátků🎄;
    - Další oblasti přijdou.
-## Jak hlídáme správnost?
+### Jak hlídáme správnost?
 **Upřímná poznámka: vzniká s pomocí AI, ale nic se k žákům nedostane bez lidské kontroly.**
 
-*Pokud někoho straší Claude ve contributors, tak Claude napsal celých 6 řádků v jednom commitu, proto tam je*
+*Pokud někoho straší Claude ve contributors, tak Claude napsal celých 6 řádků v jednom commitu prvního README, tyto řádky již dnes ani v README nejsou, proto tam je*
 
 Výsledky matematických úloh počítá program a kontroluje je nezávislý druhý program.
 Každá česká úloha má zdroje (zejména ÚJČ AV ČR) a je ručně schválena člověkem.
 
+Na aplikaci se podílelo několik reálných učitelek ZŠ a několik žáků 9. třídy ŽŠ.
+
 Obsah k vyjmenovaným slovům používá jen slova ze školního seznamu a slova k nim příbuzná, nic z rozšířených seznamů.
-## Systémové požadavky
+### Systémové požadavky
 Prohlížeč z posledních let: Chrome nebo Edge 111 a novější, Firefox 114 a novější, Safari 16.4 a novější (také na iPhonu a iPadu).
 
 Obrazovku širokou aspoň 360 pixelů(Výšku ve stovkách také), tedy běžný telefon to splňuje velice. Funguje i tablet a počítač.
@@ -50,7 +52,8 @@ Obrazovku širokou aspoň 360 pixelů(Výšku ve stovkách také), tedy běžný
 Internet jen při prvním otevření. Potom Archík funguje i bez připojení.
 
 Prohlížeč, který si smí ukládat data. V anonymním okně se postup po zavření ztratí.
-
+### Instalování
+Aplikace se sama nainstaluje automaticky a lze ji používat na její stránce i offline. Pokud ale chcete mít Archík vyloženě nainstalovaný jako aplikaci, postupujte podle stránky "Přidat na plochu" v sekci Další v aplikaci.
 ## Soukromí
 Nikam se nic neodesílá, jediné co používáme je ukládání pokroku v prohlížeči.
 
@@ -65,8 +68,6 @@ Přes GitHub issues v tomhle repu, vyžaduje GitHub účet a jsou veřejné, tak
 U každé úlohy je odkaz "Nahlásit chybu v této úloze", který otevře issue s předvyplněným číslem úlohy. Číslo se nemusí opisovat. Stačí dopsat, co je špatně.
 
 **Nápady jsou také vítány na GitHub issues**
-
-Odkaz na preview repositář odkud pochází toto README: https://github.com/tuondrulin-creator/Archik-preview/ 
 ## Verze
 v0.1 začátek projektu-30.10.2026
 
@@ -86,3 +87,5 @@ Projekt vznikl 2. 10. 2026.
 
 ## QR kód na konec pro sdílení
 <img width="820" height="820" alt="archik-qr" src="https://github.com/user-attachments/assets/12770d3e-a2f1-46ca-830d-44d8db1b3ba4" />
+
+Odkaz na preview repositář odkud pochází toto README: https://github.com/tuondrulin-creator/Archik-preview/  
