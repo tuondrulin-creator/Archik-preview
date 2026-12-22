@@ -18,18 +18,19 @@ Testovací verze, cokoliv se zde může změnit, uložený pokrok se může po v
 Slouží k testování a jako ukázka.
 ### Co teď obsahuje? 
  - Matematika: procenta, poměr, zlomky a desetinná čísla, dosazování, počítání zpaměti (nastavitelné), výrazy s mnohočleny, rovnice s postupem a zkouškou, převody jednotek a posloupnosti. Úlohy vytváří program, takže jich je téměř neomezeně. Část z nich je i v podobě jako u zkoušky: výběr z možností, ano/ne a přiřazování.
- - Čeština: 33 úloh na základní skladební dvojici, 78 na vyjmenovaná slova (aspoň šest ke každému písmenu, k písmenům v, m, l a b deset), 20 vět na větné členy, 20 na slovní druhy, 28 na náležitý tvar slova, 20 na shodu podmětu s přísudkem a 20 na čárky ve větě, celkem 219 schválených úloh.
+- Čeština: 33 úloh na základní skladební dvojici, 78 na vyjmenovaná slova (aspoň šest ke každému písmenu, k písmenům v, m, l a b deset), 40 vět na větné členy, 20 na slovní druhy, 28 na náležitý tvar slova, 20 na shodu podmětu s přísudkem a 20 na čárky ve větě, celkem 239 schválených úloh.
  - 65 pravidel, z toho 26 k matematice a 39 k češtině, s příklady a zdroji.
  - **Další funkce:**
    - Průvodce aplikací při prvním spuštění;
    - Dnešní sada, Vlastní výběr a Opakování chyb;
    - Batůžek se vzorci ze zadání testu a zápisníčkem;
    - Přehled pokroku a kalendář s termíny zkoušek;
-   - Tisk pro učitele (list A4 bez klíče, znovu vytisknutelný podle kódu);
+   - Tisk pro učitele: list A4 a k němu klíč na samostatném listu, obojí se dá podle kódu listu najít a vytisknout znovu;
    - Tiché zvuky, lehký režim a záloha pokroku do souboru;
    - Po dokončení sady se ukáže seznam úloh, ve kterých byla chyba. U úloh z češtiny je odkaz na pravidlo. Tlačítko „Zopakovat chyby“ je dá znovu;
    - Stránka Co chystáme s plánem a historií verzí;
    - Možnost přidat na plochu;
+   - Cílový čas podle obtížnosti úlohy, je jen orientační, ale pomáhá s rychlostí;
    - Licence je vždy dole s odkazem na stránku pro více informací;
    - Kompatibilita se čtečkou obrazovky;
    - Vánoční mód kolem období svátků a při adventu🎄;
@@ -42,7 +43,7 @@ Slouží k testování a jako ukázka.
 Výsledky matematických úloh počítá program a kontroluje je nezávislý druhý program.
 Každá česká úloha má zdroje (zejména ÚJČ AV ČR) a je ručně schválena člověkem.
 
-Na aplikaci se podílelo několik reálných učitelek ZŠ a několik žáků 9. třídy ŽŠ.
+Na aplikaci se podílelo několik reálných učitelek ZŠ a několik žáků 9. třídy ZŠ.
 
 Obsah k vyjmenovaným slovům používá jen slova ze školního seznamu a slova k nim příbuzná, nic z rozšířených seznamů.
 ## Systémové požadavky
@@ -84,7 +85,9 @@ v0.2.3 1.12.2026-14.12.2026
 
 v0.2.4 14.12.2026-19.12.2026 (Vánoční update)
 
-v0.3 19.12.2026-teď (Velká aktualizace s GUI změnami a novým obsahem)
+v0.3 19.12.2026-22.12.2026 (Velká aktualizace s GUI změnami a novým obsahem)
+
+v0.3.1 22.12.2026-teď (Menší opravy, 20 úloh, delší časy úloh, klíč pro učitele)
 
 Projekt vznikl 2. 10. 2026.
 
